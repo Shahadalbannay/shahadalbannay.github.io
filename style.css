@@ -106,3 +106,9 @@ p  { margin: 0 0 16px; }
   h2 { font-size: 28px; }
   .section { padding-top: 64px; padding-bottom: 64px; }
 }
+
+/* ---------- recommendations ---------- */
+.quote { justify-content: space-between; gap: 20px; }
+.quote blockquote { margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink); flex-grow: 1; }
+.quote-name { font-weight: 600; margin: 0; }
+.quote-role { font-size: 14px; color: #5A5F66; margin: 2px 0 10px; }
