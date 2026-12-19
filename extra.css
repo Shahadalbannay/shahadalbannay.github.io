@@ -1,0 +1,13 @@
+/* Extra styles for the project pages. Loaded after style.css. */
+.project-page { max-width: 880px; padding-top: 24px; padding-bottom: 88px; }
+.project-page > * { margin-top: 0; }
+.back { display: inline-block; padding: 10px 0; margin-bottom: 16px; font-weight: 600; color: var(--accent); }
+.project-page h1 { font-size: clamp(32px, 4.6vw, 46px); margin-bottom: 16px; }
+.project-page .lead { margin-bottom: 20px; }
+.project-page h2 { font-size: 24px; margin: 40px 0 12px; }
+.project-page p { color: var(--muted); }
+.project-page .tags { margin-bottom: 8px; }
+.shot { margin: 32px 0 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: #fff; }
+.proj-links { margin-top: 32px; }
+.contact .buttons + .copyright { margin-top: 48px; }

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power BI Awareness Session: Bakery Customer Behavior | Shahad Albannay</title>
+  <meta name="description" content="A Power BI demo that I built and presented on my own to show what self-service dashboards can do.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+
+<body>
+
+  <header class="container nav">
+    <a class="logo" href="index.html#top">Shahad Albannay</a>
+    <nav>
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#certifications">Certifications</a>
+      <a href="index.html#recommendations">Recommendations</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container project-page">
+    <a class="back" href="index.html#projects">← Back to projects</a>
+    <p class="eyebrow">Presentation · Saudi Aramco</p>
+    <h1>Power BI Awareness Session: Bakery Customer Behavior</h1>
+    <p class="lead">A Power BI demo that I built and presented on my own to show what self-service dashboards can do.</p>
+    <ul class="tags"><li>Power BI</li><li>Data storytelling</li><li>Presentation</li></ul>
+      <figure class="shot"><img src="images/overview.JPG" alt="Overview page of the bakery customer behavior dashboard"></figure>
+
+    <section>
+      <h2>Overview</h2>
+      <p>I built this demo for a Power BI awareness session at Saudi Aramco, and presented it on my own to colleagues and management. It analyses a public bakery sales dataset (20,000+ records across 9,465 transactions).</p>
+      <p>The report has two pages. The overview page shows the top five items sold, transactions by time of day, a trend over time and average items per order against a target. The detailed report page adds a drill-down table, a day-of-week breakdown and a weekday vs weekend comparison. In the data, coffee and bread are the two most frequently sold items.</p>
+      <h2>My role</h2>
+      <ul class="bullets">
+        <li>Built the interactive Power BI report, including KPIs, charts and a drill-down table.</li>
+        <li>Designed slicers for day type, year and day of week.</li>
+        <li>Presented the demo to colleagues and management.</li>
+      </ul>
+      <div class="buttons proj-links">
+        <a class="btn btn-primary" href="https://github.com/Shahadalbannay/data-analytics-projects/tree/main/CustomerBehaviorAnalysis_PowerBI" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="container">
+      <p class="eyebrow light">Contact</p>
+      <h2>Let's talk about your data.</h2>
+      <div class="buttons">
+        <a class="btn btn-light" href="mailto:shahadalbannay01@outlook.com">shahadalbannay01@outlook.com</a>
+        <a class="btn btn-outline-light" href="https://www.linkedin.com/in/shahad-yasseen-albannay-ecba/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline-light" href="https://github.com/Shahadalbannay" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Shahad Albannay · Eastern Province, Saudi Arabia</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

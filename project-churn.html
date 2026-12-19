@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Churn Prediction | Shahad Albannay</title>
+  <meta name="description" content="A machine learning project that predicts customer churn and shows what drives it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+
+<body>
+
+  <header class="container nav">
+    <a class="logo" href="index.html#top">Shahad Albannay</a>
+    <nav>
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#certifications">Certifications</a>
+      <a href="index.html#recommendations">Recommendations</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container project-page">
+    <a class="back" href="index.html#projects">← Back to projects</a>
+    <p class="eyebrow">Machine learning</p>
+    <h1>Customer Churn Prediction</h1>
+    <p class="lead">A machine learning project that predicts customer churn and shows what drives it.</p>
+    <ul class="tags"><li>Python</li><li>Jupyter</li><li>Classification</li></ul>
+
+    <section>
+      <h2>Overview</h2>
+      <p>I cleaned and encoded the Telco Customer Churn dataset (7,043 customers, 21 columns), then trained two classification models: Logistic Regression (77.9% accuracy) and Random Forest (78.7% accuracy).</p>
+      <p>Tenure, monthly charges, total charges and contract type came out as the strongest churn drivers.</p>
+      <h2>My role</h2>
+      <ul class="bullets">
+        <li>Cleaned the data, handled missing values and converted TotalCharges to a numeric field.</li>
+        <li>Encoded categorical features and trained both models.</li>
+        <li>Evaluated the results with a confusion matrix and feature importance.</li>
+      </ul>
+      <div class="buttons proj-links">
+        <a class="btn btn-primary" href="https://github.com/Shahadalbannay/data-analytics-projects/blob/main/ChurnPrediction.ipynb" target="_blank" rel="noopener">View the notebook on GitHub →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="container">
+      <p class="eyebrow light">Contact</p>
+      <h2>Let's talk about your data.</h2>
+      <div class="buttons">
+        <a class="btn btn-light" href="mailto:shahadalbannay01@outlook.com">shahadalbannay01@outlook.com</a>
+        <a class="btn btn-outline-light" href="https://www.linkedin.com/in/shahad-yasseen-albannay-ecba/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline-light" href="https://github.com/Shahadalbannay" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Shahad Albannay · Eastern Province, Saudi Arabia</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
